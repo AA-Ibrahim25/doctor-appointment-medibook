@@ -1,0 +1,6 @@
+{
+  "name": "Doctor Appointment Manager",
+  "description": "A comprehensive healthcare task manager and doctor appointment booking application inspired by MediBook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
